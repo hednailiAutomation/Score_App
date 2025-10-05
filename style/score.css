@@ -1,0 +1,179 @@
+
+
+    body{
+      height: 100vh;
+       background-image: url(/images/13.webp);
+       background-size: cover;
+       /* background-repeat: no-repeat; */
+      background-position-X: 350px ;
+      background-position-y: -300px;
+      transition: background-image -2s ease-in-out ;
+ 
+       
+    }
+   
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .content{
+      margin-left: -700px;
+    }
+
+    h1 {
+      width: 500px;
+      color: brown;
+      background-color: white;
+      text-align: center;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      margin: 20px;
+      margin-bottom: 2rem;
+      box-shadow: 3px 5px 8px brown;
+    }
+
+    .mand-star{
+      color: red;
+      margin-top: 35px;
+      margin-right: 10px;
+    }
+
+    .input-box {
+      margin: 20px;
+      margin-top: 2rem;
+      margin-right: 5px;
+      margin-left: 50px;
+      padding: 20px 18px;
+      border-radius: 8px;
+      
+      outline: none;
+      border: 2px solid transparent;
+      box-shadow: 3px 5px 8px grey;
+    }
+
+    .input-box:focus{
+      border-color:teal;
+    }
+
+    .input-box.success{
+        border-color:  rgb(226, 245, 12);
+    }
+
+    .input-box.error{
+      border-color: red;
+    }
+
+    .star{
+      color: red;
+    }
+
+    .mand-msg{
+      color: rgb(248, 246, 246);
+      margin-top: -20px;
+      margin-left: -950px;
+      text-shadow: 3px 5px 8px red;
+    }
+
+    .result-btn {
+      position:relative;
+      padding: 15px 20px;
+      width: 150px;
+      background-color: darkgreen;
+      color: white;
+      font-size: 25px;
+      font-weight: bold;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 3px 5px 8px rgb(92, 112, 94);
+    }
+
+    .result-btn:hover{
+      background-color: white;
+      color: darkgreen;
+    }
+
+    .result-btn:active{
+      background-color: darkgreen;
+      color: white;
+    }
+
+    .msg {
+      font-family: arial;
+      font-size: 3rem;
+      color: rgb(21, 89, 185);
+      text-align: center;
+      font-weight: bold;
+      margin-top: 0.5rem;
+      text-shadow: 3px 5px 8px rgb(66, 66, 66);
+      transform:translateX(-100%) ;
+      transition: all 1.5s ease;
+    }
+
+    
+
+    .pass{
+      color:rgb(67, 7, 7);
+      transform: translateX(0);
+      animation-name: color-pass ;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+     
+      
+    }
+
+    .redmp-pass{
+      color: blue;
+      transform: translateX(0);
+      animation-name: color-pass-redmp ;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+      
+      
+    }
+
+    .fail{
+      color: red;
+      margin-top: -10px;
+      transform: translateX(0);
+      animation-name: color-fail ;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+     
+    }
+
+
+    @keyframes color-pass {
+      from {
+          color:rgb(67, 7, 7);
+      }
+      to{
+          color: rgb(129, 25, 25);
+      }
+    }
+
+     @keyframes color-pass-redmp {
+      from {
+          color: rgb(52, 44, 118);
+      }
+      to{
+          color: rgb(31, 81, 228);
+      }
+    }
+
+     @keyframes color-fail {
+      from {
+        color: orangered;
+      }
+      to{
+          color: rgb(245, 14, 14);
+      }
+    }
